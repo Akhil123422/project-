@@ -1,7 +1,6 @@
 🛡️ TrustGuard
 A Multimodal Explainable AI Framework for Real-Time Digital Scam Detection and Risk Assessment
 📌 Overview
-
 TrustGuard is an AI-powered multimodal framework designed to detect digital scams and assess potential online threats in real time. The system analyzes multiple forms of digital information, including text messages, URLs, images, audio, and other suspicious digital content, to identify fraudulent activities and provide comprehensive risk assessments.
 
 Unlike traditional scam detection systems that rely primarily on keyword matching or predefined rules, TrustGuard combines Machine Learning, Deep Learning, Natural Language Processing (NLP), Computer Vision, and Explainable Artificial Intelligence (XAI) to identify suspicious patterns and explain its predictions.
